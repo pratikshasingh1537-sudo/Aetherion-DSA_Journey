@@ -64,3 +64,13 @@ Never sell mandatory lessons, core explanations, essential checkpoint access or 
 
 ## 7. UI direction
 Fantasy-inspired, readable and calm. Use consistent visual identity for Kingdoms, achievements, classes and pets. Prioritize legibility, clear progress indicators and responsive layouts over decorative complexity.
+
+The selected world direction is a **full-screen top-down orthogonal 2D fantasy RPG**. Checkpoint 3.2 supersedes the earlier isometric diamond-grid direction (Checkpoint 3.1). The world is viewed square-on with forests, rivers, bridges, paths, buildings and Kingdom entrances; the player and a companion pet move through it while React draws the HUD above the canvas.
+
+Game-first presentation:
+- The app opens directly into the world. There is no website sidebar or dashboard landing page; the Adventurer Journal, Kingdom Atlas, Quest Journal, Satchel, companions, profile and settings are in-game overlay panels.
+- The HUD stays compact: level/class/title, XP bar, coins and active companion, plus interaction prompts and a small controls hint.
+- Movement uses WASD or arrow keys; `E` interacts with a nearby entrance or NPC; the mouse wheel zooms; `Esc` closes an open panel and resumes movement.
+- Depth is ordered by screen Y so sprites overlap scenery naturally.
+
+The current world uses clearly labelled temporary procedural pixel-style shapes, not final art. Final hand-painted tilesets, character art, Tiled-based authoring and the collaborative Map Studio are planned separately. The prototype must not present placeholders as final art or introduce new Kingdoms, prerequisites, rewards or game mechanics.
